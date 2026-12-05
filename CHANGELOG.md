@@ -13,6 +13,15 @@ Formato MAIOR.MENOR.CORREÇÃO, lido de `version.txt`:
 - **MAIOR** só em mudança grande ou incompatível (formato do banco, quebra de API, migração manual) ou ao acompanhar um MAIOR do upstream. Quem decide é o Rodrigo.
 - **Toda entrega publicada sobe a versão**, uma por prompt, na ordem em que é publicada (o app mostra a versão que está rodando).
 
+## 3.38.0 (2026-12-05)
+
+Pedido do Rodrigo: tirar a visualização por pastas e a faixa `PageBar`, que ele não usa.
+
+- **Tela de Pastas removida do cliente** (rota `/folder/...`, página, cards de pasta e o caminho com o menu de ordenar). O seletor de pastas das configurações (pastas raiz) continua. O servidor não mudou: a API de pastas segue lá.
+- **`PageBar` removida.** O que ela guardava foi para dentro das páginas: o título da lista de faixas do artista agora fica no topo dela, e o botão de resetar o cliente foi para o fim da página de Settings. Sem a faixa, as páginas ganham os 52 px de volta.
+- "Tocando de uma pasta" no Now Playing do celular deixa de ser um link (não há mais página de destino).
+- **Ficou:** a opção "Display folders in list mode" nas configurações, agora sem efeito (a tirar depois).
+
 ## 3.37.2 (2026-12-05)
 
 Pedido do Rodrigo: limpar as sobras do repositório.
